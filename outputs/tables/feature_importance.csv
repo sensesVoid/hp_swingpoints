@@ -1,0 +1,13 @@
+,0
+mfe_atr_50b,0.64408267
+mae_atr_50b,0.26690912
+net_atr_50b,0.07824497
+atr_expansion_ratio,0.0027631717
+dist_from_round_number_atr,0.0017981698
+volume_spike_ratio,0.0017201786
+bars_since_prior_pivot,0.0009426195
+htf_trend_alignment_atr,0.00082300324
+prior_leg_size_atr,0.0007196917
+wick_to_body_ratio,0.00071049697
+retracement_pct,0.0007102149
+momentum_deceleration_ratio,0.00057559053
